@@ -1,0 +1,21 @@
+# Advent of Code @AOC_YEAR@ - Day @DAY_NUM@
+# https://adventofcode.com/@AOC_YEAR@/day/@DAY_NUM@
+import sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[3] / "common" / "python"))
+from aoc import *  # noqa: E402,F401,F403
+
+
+def part1(data):
+    return 0
+
+
+def part2(data):
+    return 0
+
+
+if __name__ == "__main__":
+    data = lines(read_input(__file__))
+    run("Part 1", lambda: part1(data))
+    run("Part 2", lambda: part2(data))

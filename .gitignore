@@ -1,0 +1,21 @@
+# Secrets: AoC session cookie
+.aoc_session
+
+# Puzzle inputs (AoC asks not to redistribute them)
+days/**/input.txt
+days/**/puzzle.html
+days/**/*.part
+
+# Build / IDE
+build*/
+out/
+.vs/
+.vscode/
+.idea/
+CMakeUserPresets.json
+compile_commands.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/

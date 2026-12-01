@@ -1,0 +1,25 @@
+{
+  "default_year": 2026,
+  "build_dir": "build",
+  "cmake_preset": "default",
+  "languages": [
+    {
+      "id": "cpp",
+      "name": "C++",
+      "ext": ".cpp",
+      "comment": "//",
+      "planned": false,
+      "build": ["cmake", "--build", "{build_dir}", "--target", "{target}"],
+      "run": ["{build_dir}/{target}{exe}", "{input}"]
+    },
+    {
+      "id": "py",
+      "name": "Python",
+      "ext": ".py",
+      "comment": "#",
+      "planned": false,
+      "build": [],
+      "run": ["{python}", "{source}", "{input}"]
+    }
+  ]
+}

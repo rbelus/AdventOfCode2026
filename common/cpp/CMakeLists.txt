@@ -1,0 +1,8 @@
+add_library(aoc_utils INTERFACE)
+target_include_directories(aoc_utils INTERFACE "${CMAKE_CURRENT_SOURCE_DIR}/include")
+target_compile_features(aoc_utils INTERFACE cxx_std_20)
+if(MSVC)
+    target_compile_options(aoc_utils INTERFACE /W4 /permissive-)
+else()
+    target_compile_options(aoc_utils INTERFACE -Wall -Wextra)
+endif()
