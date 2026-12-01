@@ -1,5 +1,15 @@
 # Advent of Code — C++ & Python (2026, and any past year)
 
+This year marks a heavy shift in our programming habits, with AI being everywhere and better than me at coding.
+So I'll focus on the puzzles to solve them as usual the human way, but I have made some use of Claude to create an easy environment config for Python & C++ (and other languages if desired...).
+Clearly the goal here is to test if I have still some brains left after heavy usage of AI the past few months, yet to benefit from it for some easy tooling.
+I already make some tools like this in my day-to-day jobs so I'll focus on what I can't usually do : algorithm and puzzles.
+
+Here's hoping only the first setup commit will be assisted by an agent !
+
+In case someone wants to use the GUI shipped here, here are some Claude provided instructions.
+GUI is based on Python 3.11 + PySide6.
+
 ## Setup (once)
 Put your adventofcode.com `session` cookie in `.aoc_session` (gitignored) or the `AOC_SESSION` env var.
 The default year and the languages live in [aoc.json](aoc.json) (read by both CMake and the dashboard).
